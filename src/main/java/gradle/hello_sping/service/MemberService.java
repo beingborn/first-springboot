@@ -4,12 +4,11 @@ import java.util.List;
 import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Service;
+
 
 import gradle.hello_sping.domain.Member;
 import gradle.hello_sping.repository.MemberRepository;
 
-@Service
 public class MemberService {
 	
 	private final MemberRepository memberRepository;
